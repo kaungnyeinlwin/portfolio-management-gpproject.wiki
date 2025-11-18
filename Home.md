@@ -1,7 +1,7 @@
-# 🐾 Purrfolio  
+# 🐾 Purrtfolio  
 *Your purr-fect companion for managing stocks with a little extra fluff.*
 
-**Purrfolio** is a playful, pet-themed stock portfolio management app designed for pet owners, animal lovers, and anyone who wants their financial life to feel warm and fuzzy. Instead of cold numbers and intimidating charts, Purrfolio brings a cozy, friendly vibe to investing.
+**Purrtfolio** is a playful, pet-themed stock portfolio management app designed for pet owners, animal lovers, and anyone who wants their financial life to feel warm and fuzzy. Instead of cold numbers and intimidating charts, Purrtfolio brings a cozy, friendly vibe to investing.
 
 ## ✨ Features
 - 📈 **Track Your Stocks** with a simple, intuitive, pet-inspired dashboard.  
@@ -16,4 +16,4 @@
 - Anyone who enjoys a sprinkle of cuteness in their daily routines  
 
 ## 🌟 Why You'll Love It
-Purrfolio blends **financial clarity** with **warm, pet-friendly charm**, making your investing journey both productive and delightful. Like a loyal companion sitting quietly by your side, Purrfolio is here to guide you—one paw at a time.
+Purrtfolio blends **financial clarity** with **warm, pet-friendly charm**, making your investing journey both productive and delightful. Like a loyal companion sitting quietly by your side, Purrtfolio is here to guide you—one paw at a time.
