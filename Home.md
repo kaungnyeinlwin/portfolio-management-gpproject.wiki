@@ -7,7 +7,7 @@
 - 📈 **Track Your Stocks** with a simple, intuitive, pet-inspired dashboard.  
 - 🐶 **Cute Portfolio Insights** presented through charming animations and pet metaphors.  
 - 🐱 **Smart Alerts** that notify you like a happy meow or a gentle paw tap.  
-- 🔍 **See Live Market Prices** Check the latest stock quotes instantly with real-time updates from the "Stock Treat Bowl."
+- 🔍 **See Live Market Prices** Check the latest stock quotes instantly with real-time updates.
 - 🛒 **Quick Tap-to-Adopt Trading** Easily execute buy orders right in the app.
 - 🐾 **Custom Themes** featuring cats, dogs, and other adorable companions.
 
